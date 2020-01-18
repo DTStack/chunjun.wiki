@@ -1,5 +1,5 @@
 ## 目录
-* FlinkX介绍
+* [FlinkX介绍](https://github.com/DTStack/flinkx/wiki)
 * Quick Start
 * Json脚本结构
 * Kerberos
