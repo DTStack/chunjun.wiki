@@ -25,5 +25,5 @@ mvn clean package -Prelease -DscriptType=bat
 
 ### 运行任务
 ```
-bin/flinkx -mode local -job /Users/softfly/company/flink-data-transfer/jobs/task_to_run.json
+bin/flinkx -mode local -job ./examples/stream_example.json
 ```
