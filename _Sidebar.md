@@ -1,6 +1,6 @@
 ## 目录
 * [FlinkX介绍](https://github.com/DTStack/flinkx/wiki)
-* Quick Start
+* [Quick Start](https://github.com/DTStack/flinkx/wiki/Quick-start)
 * Json脚本结构
 * Kerberos
 * 统计指标
