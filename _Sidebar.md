@@ -1,8 +1,15 @@
-#### [Introduction](https://github.com/DTStack/flinkx/wiki)
-#### [Quick Start](https://github.com/DTStack/flinkx/wiki/Quick-start)
-#### [Documentation for plugins](https://github.com/DTStack/flinkx/wiki/%E6%94%AF%E6%8C%81%E5%93%AA%E4%BA%9B%E6%95%B0%E6%8D%AE%E6%BA%90)
-#### [Metrics]()
-#### [Failure recovery]()
-#### [Kerberos]()
-#### [How to contribute]()
-#### [Q&A]()
+#### [Introduction](https://github.com/DTStack/flinkx/wiki/Home_CH)
+
+#### [Quick Start](https://github.com/DTStack/flinkx/wiki/Quick-start_CH)
+
+#### [Documentation for plugins](https://github.com/DTStack/flinkx/wiki/Documentation-for-plugins_CH)
+
+#### [Metrics](https://github.com/DTStack/flinkx/wiki/Metrics_CH)
+
+#### [Failure recovery](https://github.com/DTStack/flinkx/wiki/Failure-recovery_CH)
+
+#### [Kerberos](https://github.com/DTStack/flinkx/wiki/Kerberos_CH)
+
+#### [How to contribute](https://github.com/DTStack/flinkx/wiki/How-to-contribute_CH)
+
+#### [Q&A](https://github.com/DTStack/flinkx/wiki/QA)
