@@ -98,7 +98,7 @@ rest.bind-port: 8888
 任务运行后可以通过8888端口访问flink界面查看任务运行情况：
 
 <div align=center>
-  <img src="https://github.com/DTStack/flinkx/blob/1.8_release/docs/images/quick_1.png" width=500 />
+  <img src="https://github.com/DTStack/flinkx/blob/1.8_release/docs/images/quick_1.png" />
 </div>
 
 ### Standalone模式运行
@@ -123,7 +123,7 @@ $FLINK_HOME/bin/start-cluster.sh
 通过8081端口检查集群是否启动成功
 
 <div align=center>
-  <img src="https://github.com/DTStack/flinkx/blob/1.8_release/docs/images/quick_2.png" width=500 />
+  <img src="https://github.com/DTStack/flinkx/blob/1.8_release/docs/images/quick_2.png" />
 </div>
 
 把任务提交到集群上运行：
@@ -137,7 +137,7 @@ $FLINK_HOME/bin/start-cluster.sh
 在集群上查看任务运行情况
 
 <div align=center>
-  <img src="https://github.com/DTStack/flinkx/blob/1.8_release/docs/images/quick_3.png" width=500 />
+  <img src="https://github.com/DTStack/flinkx/blob/1.8_release/docs/images/quick_3.png" />
 </div>
 
 ### 以Yarn Session模式运行任务
@@ -160,11 +160,11 @@ $FLINK_HOME/bin/yarn-session.sh -n 1 -s 2 -jm 1024 -tm 1024
 ```
 
 <div align=center>
-  <img src="https://github.com/DTStack/flinkx/blob/1.8_release/docs/images/quick_4.png" width=500 />
+  <img src="https://github.com/DTStack/flinkx/blob/1.8_release/docs/images/quick_4.png" />
 </div>
 
 <div align=center>
-  <img src="https://github.com/DTStack/flinkx/blob/1.8_release/docs/images/quick_5.png" width=500 />
+  <img src="https://github.com/DTStack/flinkx/blob/1.8_release/docs/images/quick_5.png" />
 </div>
 
 把任务提交到这个yarn session上：
@@ -179,7 +179,7 @@ $FLINK_HOME/bin/yarn-session.sh -n 1 -s 2 -jm 1024 -tm 1024
 然后在flink界面查看任务运行情况：
 
 <div align=center>
-  <img src="https://github.com/DTStack/flinkx/blob/1.8_release/docs/images/quick_6.png" width=500 />
+  <img src="https://github.com/DTStack/flinkx/blob/1.8_release/docs/images/quick_6.png" />
 </div>
 
 ### 以Yarn Perjob模式运行任务
@@ -212,11 +212,11 @@ bin/flinkx -mode yarnPer \
 然后在集群上查看任务运行情况
 
 <div align=center>
-  <img src="https://github.com/DTStack/flinkx/blob/1.8_release/docs/images/quick_7.png" width=500 />
+  <img src="https://github.com/DTStack/flinkx/blob/1.8_release/docs/images/quick_7.png" />
 </div>
 
 <div align=center>
-  <img src="https://github.com/DTStack/flinkx/blob/1.8_release/docs/images/quick_8.png" width=500 />
+  <img src="https://github.com/DTStack/flinkx/blob/1.8_release/docs/images/quick_8.png" />
 </div>
 
 ## 参数说明
