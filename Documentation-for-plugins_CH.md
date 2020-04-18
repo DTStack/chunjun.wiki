@@ -239,20 +239,20 @@ log用于配置Flinkx中定义的插件日志的保存与记录。具体配置�
 
 # 插件使用文档
 
-| 数据库                                                                                             | 文档                   | 文档         |
-| ----------------------------------------------------------------------------------------------- | -------------------- | ---------- |
-| 关系数据库(MySQL,Oracle,Sqlserver,Postgresql,Db2,Gbase,PolarDB,ClickHouse,SAP Hana,Teradata,Phoenix) | [reader]()           | [writer]() |
-| HDFS                                                                                            | [reader]()           | [writer]() |
-| FTP                                                                                             | [reader]()[reader]() | [writer]() |
-| Kudu                                                                                            | [reader]()           | [writer]() |
-| ElasticSearch                                                                                   | [reader]()           | [writer]() |
-| Hbase                                                                                           | [reader]()           | [writer]() |
-| Cassandra                                                                                       | [reader]()           | [writer]() |
-| ODPS                                                                                            | [reader]()           | [writer]() |
-| Carbondata                                                                                      | [reader]()           | [writer]() |
-| Redis                                                                                           | [reader]()           |            |
-| Hive                                                                                            |                      | [writer]() |
-| MongoDB                                                                                         | [reader]()           | [writer]() |
-| Kafka                                                                                           | [reader]()           | [writer]() |
-| EMQX                                                                                            | [reader]()           | [writer]() |
-| MySQL Binlog                                                                                    | [reader]()           |            |
+| 数据库                                                                                             | 文档                                                             | 文档                                                             |
+| ----------------------------------------------------------------------------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------- |
+| 关系数据库(MySQL,Oracle,Sqlserver,Postgresql,Db2,Gbase,PolarDB,ClickHouse,SAP Hana,Teradata,Phoenix) | [reader]()                                                     | [writer]()                                                     |
+| HDFS                                                                                            | [reader](https://github.com/DTStack/flinkx/wiki/hdfsreader_CH) | [writer](https://github.com/DTStack/flinkx/wiki/hdfswriter_CH) |
+| FTP                                                                                             | [reader](https://github.com/DTStack/flinkx/wiki/ftpreader_CH)  | [writer](https://github.com/DTStack/flinkx/wiki/ftpwriter_CH)  |
+| Kudu                                                                                            | [reader]()                                                     | [writer]()                                                     |
+| ElasticSearch                                                                                   | [reader]()                                                     | [writer]()                                                     |
+| Hbase                                                                                           | [reader]()                                                     | [writer]()                                                     |
+| Cassandra                                                                                       | [reader]()                                                     | [writer]()                                                     |
+| ODPS                                                                                            | [reader]()                                                     | [writer]()                                                     |
+| Carbondata                                                                                      | [reader]()                                                     | [writer]()                                                     |
+| Redis                                                                                           | [reader]()                                                     |                                                                |
+| Hive                                                                                            |                                                                | [writer]()                                                     |
+| MongoDB                                                                                         | [reader]()                                                     | [writer]()                                                     |
+| Kafka                                                                                           | [reader]()                                                     | [writer]()                                                     |
+| EMQX                                                                                            | [reader]()                                                     | [writer]()                                                     |
+| MySQL Binlog                                                                                    | [reader]()                                                     |                                                                |
